@@ -32,6 +32,8 @@ import numpy as np
 # --- Auto-clean any leftover .trash directories (from older versions) ---
 from shutil import rmtree
 
+import utils.transport
+import utils.session
 for trash_dir in Path("dataset").rglob(".trash"):
     try:
         rmtree(trash_dir, ignore_errors=True)
